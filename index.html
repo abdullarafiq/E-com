@@ -6,9 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Shop modern fashion, footwear and lifestyle products at NOVA & CO.">
     <title>NOVA & CO. | Discover Your Style</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS Browser Script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
+<body id="page-top">
 
     <!-- Navigation -->
     <header class="site-header">
@@ -25,7 +29,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="top">
 
         <!-- Hero Section -->
         <section class="hero" id="home">
@@ -66,11 +70,16 @@
 
             <section class="product-grid">
 
-                <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
-                        alt="White premium cotton casual t-shirt"
-                    >
+                <!-- Product 1: Tailwind Card -->
+                <article class="product-card flex flex-col rounded-2xl p-4 shadow-md">
+
+                    <div class="product-image-wrap">
+                        <img
+                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+                            alt="White premium cotton casual t-shirt"
+                        >
+                        <span class="sale-badge">SALE 20% OFF</span>
+                    </div>
 
                     <section class="product-info">
                         <p class="product-category">FASHION</p>
@@ -83,11 +92,14 @@
                     </section>
                 </article>
 
+                <!-- Product 2 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
-                        alt="Premium brown handbag with elegant design"
-                    >
+                    <div class="product-image-wrap">
+                        <img
+                            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
+                            alt="Premium brown handbag with elegant design"
+                        >
+                    </div>
 
                     <section class="product-info">
                         <p class="product-category">ACCESSORIES</p>
@@ -100,11 +112,14 @@
                     </section>
                 </article>
 
+                <!-- Product 3 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
-                        alt="Red athletic sneakers with white sole"
-                    >
+                    <div class="product-image-wrap">
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                            alt="Red athletic sneakers with white sole"
+                        >
+                    </div>
 
                     <section class="product-info">
                         <p class="product-category">FOOTWEAR</p>
@@ -117,11 +132,14 @@
                     </section>
                 </article>
 
+                <!-- Product 4 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
-                        alt="Minimal classic wristwatch with a dark strap"
-                    >
+                    <div class="product-image-wrap">
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                            alt="Minimal classic wristwatch with a dark strap"
+                        >
+                    </div>
 
                     <section class="product-info">
                         <p class="product-category">LIFESTYLE</p>
@@ -156,6 +174,11 @@
         </section>
 
     </main>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">
+        ↑
+    </a>
 
     <!-- Footer -->
     <footer class="site-footer">
